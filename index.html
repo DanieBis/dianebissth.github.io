@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <header>
+        <div class="nom-div">
+            <div class="nom">
+                <p>Diane<span> Bissereth</span></p>
+            </div>
+        </div>
+
+        <ul>
+            <li><a href="#">Accueil</a></li>
+            <li><a href="#">À propos</a></li>
+            <li><a href="#">Projet</a></li>
+            <li><a href="#">Compétences</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </header>
+
+    <section id="pres" class="section">
+        <div class="htmlc">
+            <div class="web">
+                <h2>Je suis [<span>Diane</span>], Développeuse en devenir </br> passionnée par le web et la photographie !</h2>
+                <button onclick="document.getElementById('proj-section').scrollIntoView({behavior:'smooth'})">Voir mes projets</button>
+        </div>
+        </div>
+    </section>
+
+    <section id="prop-section">
+        <h4>A propos</h4>
+        <div class="text-center">
+            <div class="text">
+        <p>Je m'appelle [<span>Diane</span>], passionnée par la </br> création de sites web moderne et interatifs</p></br>
+        <p>Je suis actuellement étudiante en <span>développement web,</span></br> et je cherche à améliorer mes
+            compétences en Javascript, HTML et CSS.</p></br>
+        <p>J'adore transformer mes idées en projets concrets</br> et expériementer avec les nouvelles technologies.</p></br>
+        <a href="Curriculum Vitæ Diane.pdf" class="submit-cv">Télécharger mon CV</a>
+        </div>
+        <div class="image">
+            <img src="Diane.jpg" alt="Ma photo">
+        </div>
+    </section>
+
+    <section id="proj-section">
+        <h4>Mes projets</h4>
+        <div class="projet-site">
+            <div class="projet-it">
+                <p class="description">Site du journal entrepreneurial</p>
+                <p class="competences">HTML, CSS, Javascript</p>
+                <a href="exercice3.html" target="_blank" class="button">Voir</a>
+            </div>
+            <div class="projet-it">
+                <p class="description">Séance photo autour de la danse</p>
+                <p class="competences">Matériel photographique, danseurs, lieu du shooting</p>
+                <a href="exercice1.html" target="_blank" class="button">Voir</a>
+            </div>
+            <div class="projet-it">
+                <p class="description">Triage photo pour exposition</p>
+                <p class="competences">Visite de la salle, impression des photos</p>
+                <a href="temps_reel.html" target="_blank" class="button">Voir</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="comp" class="comp">
+        <h4>Mes compétences</h4>
+        <div class="competence">
+            <div class="it">
+                <h3>Soft Skills</h3>
+                <p>Photographie</p>
+                <div class="bar"><div class="fill" style="width:90%"></div></div>
+                <p>Une Bonne technique</p>
+                <div class="bar"><div class="fill" style="width:80%"></div></div>
+                <p>Créativité</p>
+                <div class="bar"><div class="fill" style="width:95%"></div></div>
+            </div>
+
+            <div class="it">
+                <h3>Hard Skills</h3>
+                <p>Elaboration d'un projet photo de A à Z</p>
+                <div class="bar">
+                    <div class="fill" style="width:65%"></div>
+                </div>
+                <p>Retouche photo</p>
+                <div class="bar">
+                    <div class="fill" style="width:35%" ></div>
+                </div>
+                <p>Techniques de post-production</p>
+                <div class="bar">
+                    <div class="fill" style="width:40%"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <p>Vous avez un <span>projet en tête ?</span></p>
+        <p>N'hésitez pas à me <span>contacter</span></p>
+
+        <form>
+            <div class="input-box">
+                <input type="text" placeholder="Votre prénom" required>
+                <input type="text" placeholder="Votre nom" required>
+            </div>
+            <input type="text" placeholder="Votre sujet" required>
+            <textarea placeholder="Ecrivez votre message" required></textarea>
+            <button type="submit" class="button">Envoyer</button>
+        </form>
+    </section>
+    <footer>
+        <p>Designed by <span> Diane Bissereth</span> with HTML CSS JS</p></br>
+        <p>Tous droits réservés - 2025</p>
+    </footer>
+    <script src="index.js"></script>
+    </body>
+    </html>

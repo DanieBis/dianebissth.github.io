@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercice4</title>
+</head>
+<body>
+    <label for="DATE">L'heure actuelle :</label>
+    <input type="text" id="DATE" readonly>
+    <script>
+        function afficherheure(){
+            let D= new Date();
+            let heures= D.getHours().toString().padStart(2,"0");
+            let minute= D.getMinutes().toString().padStart(2,"0");
+            let seconde= D.getSeconds().toString().padStart(2,"0");
+            let heure=heures+":"+minute+":"+seconde;
+            document.getElementById("DATE").value=heure;
+            setTimeout(afficherheure, 1000);
+        }
+        afficherheure();
+    </script>
+</body>
+</html>
